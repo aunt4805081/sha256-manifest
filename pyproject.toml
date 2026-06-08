@@ -1,0 +1,10 @@
+[project]
+name = 'sha256-manifest'
+version = '0.1.0'
+description = 'Build and verify SHA-256 manifests for directory transfers.'
+authors = [{ name = 'Natalia Zielinski' }]
+requires-python = '>=3.10'
+dependencies = []
+
+[project.scripts]
+manifest = 'manifest_tool.cli:main'
